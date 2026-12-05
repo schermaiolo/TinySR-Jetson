@@ -54,6 +54,19 @@ For one test image, the C++ output reached **53.29 dB PSNR against the original 
 
 ---
 
+## Community & Online Presence
+
+I've shared TinySR-Jetson with the Jetson and CUDA communities, along with a project write-up covering the implementation and results.
+
+- [NVIDIA Developer Forums — TinySR-Jetson on Jetson Orin Nano](https://forums.developer.nvidia.com/t/tinysr-jetson-native-c-cuda-tensorrt-image-super-resolution-on-jetson-orin-nano/391220)
+- [Hackster.io — TinySR-Jetson: Super Resolution on Jetson Orin Nano](https://www.hackster.io/schermaiolo/tinysr-jetson-super-resolution-on-jetson-orin-nano-d262e6)
+- [Reddit — r/JetsonNano](https://www.reddit.com/r/JetsonNano/comments/1ydoi0f/i_ported_a_diffusionbased_superresolution_model/)
+- [Reddit — r/CUDA](https://www.reddit.com/r/CUDA/comments/1ydoi8d/i_ported_a_diffusionbased_superresolution_model/)
+
+**Community project submission:** [NVIDIA Jetson AI Lab — PR #484](https://github.com/NVIDIA-AI-IOT/jetson-ai-lab/pull/484) *(submitted; pending review)*.
+
+---
+
 ## License
 
 Apache-2.0 — see [LICENSE](LICENSE) and [NOTICE](NOTICE). The original TinySR architecture files included under `third_party/tinysr_python/` retain their upstream attribution and license. Pretrained weights and compiled TensorRT engines are **not** distributed here.
